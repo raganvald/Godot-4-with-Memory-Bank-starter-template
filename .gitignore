@@ -5,6 +5,11 @@
 .godot/
 .nomedia
 
+# Godot C#
+bin/
+obj/
+*.csproj.user
+
 # Godot-specific ignores
 .import/
 export.cfg
@@ -23,3 +28,26 @@ mono_crash.*.json
 *.exe
 # Uncomment if your project does not version PCK files as runtime dependencies.
 # *.pck
+
+# General
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Heavy binary assets & media (biggest token eaters!)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.wav
+*.mp3
+*.ogg
+*.ttf
+*.woff2
+*.glb
+*.fbx
+*.import
+*.uid
